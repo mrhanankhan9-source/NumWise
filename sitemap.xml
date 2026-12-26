@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://mrhanankhan9-source.github.io/NumWise/</loc>
-  </url>
+  <url><loc>https://mrhanankhan9-source.github.io/NumWise/</loc></url>
+  <url><loc>https://mrhanankhan9-source.github.io/NumWise/calculators/profit.html</loc></url>
+  <url><loc>https://mrhanankhan9-source.github.io/NumWise/calculators/margin.html</loc></url>
+  <url><loc>https://mrhanankhan9-source.github.io/NumWise/calculators/markup.html</loc></url>
+  <url><loc>https://mrhanankhan9-source.github.io/NumWise/calculators/discount.html</loc></url>
+  <url><loc>https://mrhanankhan9-source.github.io/NumWise/calculators/tax.html</loc></url>
+  <url><loc>https://mrhanankhan9-source.github.io/NumWise/calculators/break.html</loc></url>
 </urlset>
