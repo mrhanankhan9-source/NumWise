@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://mrhanankhan9-source.github.io/NumWise/sitemap.xml
